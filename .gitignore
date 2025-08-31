@@ -1,0 +1,44 @@
+# Build directories
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/_deps/
+
+# CMake generated files
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+# Visual Studio files
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.vcxproj.user
+
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+*.idb
+*.log
+*.ilk
+
+# Generated CSV files
+*.csv
+
+# IDE directories
+.idea/
+.vscode/
+.vs/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Test results
+Testing/
+
+# Backup files
+*~
+*.bak

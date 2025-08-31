@@ -1,0 +1,6 @@
+CREATE TABLE employees (id int, name string); CREATE TABLE products (id int, name string);
+INSERT INTO employees (id, name) VALUES (1, "Alice"), (2, "Bob"), (3, "Bob"); INSERT INTO products (id, name) VALUES (101, "Laptop");
+SELECT * FROM employees; SELECT name FROM products;
+UPDATE employees SET name = "Alice" WHERE id = 2;
+DELETE FROM employees WHERE name = "Bob";
+DELETE FROM products WHERE id > 100;
